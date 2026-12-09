@@ -60,7 +60,7 @@ The plugin has no API key, and none is needed.
 | Path | Used by |
 |---|---|
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude (Code, Cowork, Desktop) and Grok Build, which reads Claude plugins |
-| `plugin.json`, `mcp.json` | OpenAI ChatGPT and Codex (Agent Plugins 1.0.0) |
+| `plugin.json`, `mcp.json` on the [`openai-package`](https://github.com/Igdrasil-AB/igdrasil-agent-plugin/tree/openai-package) branch | OpenAI ChatGPT and Codex (Agent Plugins 1.0.0). They live on their own branch because the Claude directory reads `main` and refuses a second manifest that names image files. |
 | `skills/` | Monthly finance review, Swedish VAT review, open invoice review |
 
 Developer documentation: <https://developer.igdrasil.se/mcp-api>
