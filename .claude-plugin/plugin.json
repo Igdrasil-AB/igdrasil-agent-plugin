@@ -21,7 +21,6 @@
     "reconciliation"
   ],
   "privacyPolicyUrl": "https://igdrasil.se/privacy",
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://developer.igdrasil.se/mcp-api",
   "supportUrl": "https://igdrasil.se/kontakt/",
   "termsOfServiceUrl": "https://igdrasil.se/terms"
