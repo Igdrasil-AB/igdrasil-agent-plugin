@@ -24,8 +24,8 @@ jobs:
           MCP_URL = "https://accounting.igdrasil.se/api/mcp"
           NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
           SECRET = re.compile(r"sk-ant-|sk-[A-Za-z0-9]{20}|ghp_|github_pat_|Bearer [A-Za-z0-9]|CLIENT_SECRET|BEGIN [A-Z ]*PRIVATE KEY")
-          # Files the Claude directory accepts from an unverified organization.
-          ALLOWED_SUFFIXES = {".md", ".txt", ".json", ".yml", ".yaml", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico"}
+          # Text only: the Claude directory refused even a plain PNG icon.
+          ALLOWED_SUFFIXES = {".md", ".txt", ".json", ".yml", ".yaml"}
           ALLOWED_NAMES = {"LICENSE", ".gitignore"}
 
 
@@ -49,8 +49,9 @@ jobs:
               for field in ("description", "version", "author", "license"):
                   if not plugin.get(field):
                       problems.append(f"plugin.json missing {field}")
-              if plugin.get("icon") != "./.claude-plugin/icon.png" or not (ROOT / ".claude-plugin/icon.png").is_file():
-                  problems.append("plugin.json icon must be ./.claude-plugin/icon.png and the file must exist")
+              # The directory refuses images it cannot check (12-09), so ship none.
+              if "icon" in plugin:
+                  problems.append("plugin.json must not set icon: the directory refuses the image")
 
               server = (mcp.get("mcpServers") or {}).get("igdrasil") or {}
               if server.get("url") != MCP_URL:
