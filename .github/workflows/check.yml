@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # Inline and standard library only: the Claude directory refuses code
-      # files, and anything that downloads code, from unverified organizations.
+      # files and extra packages from unverified organizations.
       - name: check package
         run: |
           python3 - <<'PY'
@@ -44,6 +44,8 @@ jobs:
               name = plugin.get("name", "")
               if not (NAME.match(name) and len(name) <= 64):
                   problems.append(f"plugin name {name!r} must be kebab-case, <=64 chars")
+              if plugin.get("displayName") != "Igdrasil Bokföring":
+                  problems.append("plugin.json displayName must be the listing name, Igdrasil Bokföring")
               for field in ("description", "version", "author", "license"):
                   if not plugin.get(field):
                       problems.append(f"plugin.json missing {field}")
