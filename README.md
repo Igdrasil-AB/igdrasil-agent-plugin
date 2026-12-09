@@ -30,17 +30,12 @@ move money, pay invoices, or file tax or VAT returns. The server enforces this:
 it applies a staged operation only after it finds the approval a person recorded
 in the Igdrasil app.
 
-## Install
+## Add it
 
-Claude Code:
-
-```text
-/plugin marketplace add Igdrasil-AB/igdrasil-agent-plugin
-/plugin install igdrasil-bokforing@igdrasil
-```
-
-Claude.ai and ChatGPT: add Igdrasil Bokföring from the connector or plugin directory once
-it is listed there. Until then, add a custom connector with the URL below.
+Add Igdrasil Bokföring from the plugin or connector directory in Claude, or
+from the plugin directory in ChatGPT, once it is listed there. Until then, add
+a custom connector with the URL below. Claude Code's plugin documentation
+explains how to add a plugin from a GitHub repository.
 
 ## Connect
 
