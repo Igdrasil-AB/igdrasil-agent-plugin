@@ -30,7 +30,7 @@ Lists the open customer invoices (accounts receivable) for one Igdrasil company.
 - Smooth over an inconsistency the tool reports. Pass it on to the user.
 
 If the user asks to pay, book a payment or send a reminder, decline. Point
-them to the Igdrasil app at https://accounting.igdrasil.se.
+them to the Igdrasil app.
 
 ## Output
 

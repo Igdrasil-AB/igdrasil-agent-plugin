@@ -33,7 +33,7 @@ window the user gives.
   Igdrasil has no cash-flow report; say the figure is bank balances.
 
 If the user asks you to change the books, decline. Point them to the Igdrasil
-app at https://accounting.igdrasil.se, where a person reviews and applies
+app, where a person reviews and applies
 changes.
 
 ## Output
