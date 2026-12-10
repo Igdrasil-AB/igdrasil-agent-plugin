@@ -32,7 +32,7 @@ Show the VAT position for a period the user names (month, quarter or year).
 - Pay the VAT balance.
 
 If the user asks to file or settle, decline. Filing and settlement are done in
-the Igdrasil app at https://accounting.igdrasil.se.
+the Igdrasil app.
 
 ## Output
 

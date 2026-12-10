@@ -2,8 +2,7 @@
   "name": "igdrasil",
   "description": "Igdrasil plugins for Claude Code and Grok Build.",
   "owner": {
-    "name": "Igdrasil AB",
-    "email": "erik@igdrasil.se"
+    "name": "Igdrasil AB"
   },
   "plugins": [
     {
