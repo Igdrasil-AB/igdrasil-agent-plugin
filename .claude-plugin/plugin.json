@@ -1,8 +1,8 @@
 {
   "name": "igdrasil-bokforing",
   "displayName": "Igdrasil Bokföring",
-  "version": "0.1.0",
-  "description": "Swedish BAS accounting from Igdrasil: reports, VAT, invoices, bank, documents, payroll and year-end. The assistant can read the books and prepare changes such as vouchers, supplier payments and VAT returns. Nothing is booked, paid or filed until a person approves it in the Igdrasil app, and payments and filings also need a signature.",
+  "version": "0.2.0",
+  "description": "Swedish BAS accounting from Igdrasil: reports, VAT, invoices, bank, documents, payroll and year-end. The assistant reads the books and prepares changes. It can post a voucher, reconcile bank lines or record a supplier payment only after you confirm that exact change in the chat. Bank payments and VAT or tax filings still need approval and a signature in the Igdrasil app.",
   "author": {
     "name": "Igdrasil AB",
     "url": "https://igdrasil.se"
