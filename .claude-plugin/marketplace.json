@@ -8,7 +8,7 @@
     {
       "name": "igdrasil-bokforing",
       "source": "./",
-      "description": "Swedish BAS accounting from Igdrasil: reports, VAT, open invoices, documents and reconciliation."
+      "description": "Ask Claude about your Swedish company's books in Igdrasil: results, VAT, open invoices, bank and payroll. Claude can prepare vouchers, bank matches and supplier payments, and post them once you confirm in the chat. Bank payments and tax filings still need your signature in the Igdrasil app."
     }
   ]
 }
